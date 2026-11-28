@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Sumi</title>
         <item>
-            <title>0.1.5</title>
-            <pubDate>Sat, 28 Nov 2026 09:22:03 +0000</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <title>0.1.6</title>
+            <pubDate>Sat, 28 Nov 2026 14:26:02 +0000</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/arimoteeee-blip/SumiUpdates/main/releases/v0.1.5/Sumi-0.1.5.zip" length="4799371" type="application/octet-stream" sparkle:edSignature="wCpJQUdcOT8scL8CIysi1fBtfcECF0OTDz/2kXUk3uCrwxakSvrgTrHXogRDTXIXCUlX8ayv5G0jOiWeqchADA=="></enclosure>
+            <enclosure url="https://raw.githubusercontent.com/arimoteeee-blip/SumiUpdates/main/releases/v0.1.6/Sumi-0.1.6.zip" length="4894913" type="application/octet-stream" sparkle:edSignature="a7Dqpik2Sfn4ufH0rqWTFRpu4DysHJX7SP3pdhd1kgCyvLpd6qlqPxDnNkt3Lq2uGeVAb6gdlrdeDhodGfs3Ag=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tfqtRcX6HtolZltUoIJXr6Tu7vtGw2CKSS0YMoPRGwvgzoR1gj0/f5Hn2TN6+5lpQ4NU1WQ8HDDnrdTaXvkbDQ==
+edSignature: v7+acOJhNuHCuTs1QEtNreo4P23gf6QMxHsfF3m66rsvZRicJ201HRgbsa53tSrvHrsoUDau+rokdCiDqVulAw==
 length: 1055
 -->
