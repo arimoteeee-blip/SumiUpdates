@@ -1,9 +1,0 @@
-{
-  "version": "0.1.10",
-  "build": "28",
-  "artifactURL": "https://sdmntprkoreacentral.oaiusercontent.com/files/00000000-7410-8206-9902-ada32a470545/raw?se=2026-12-02T15%3A27%3A57Z&sp=r&sv=2026-06-06&sr=b&scid=ade3db68-c12e-455f-9f8c-14613931c5f7&skoid=9063adf3-a524-4acf-b70a-8731b33f2f50&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-02T01%3A25%3A29Z&ske=2026-12-03T01%3A25%3A29Z&sks=b&skv=2026-06-06&sig=6%2Bak47pvvYZ4VYmeX7MWTitiH0ak2tv5440uSrJ4Qhc%3D",
-  "artifactSHA256": "f7881ec1a8fe07ded67336736fb476db965866671a0b9109542bb011687a9e70",
-  "bytes": 6027102,
-  "sha256": "82a65d70b6273b56855f26941109947f74426fff3330219e9a9666c09008cafd",
-  "feedSHA256": "11f39ca2f2e2663476d3cdc9108ba1b41d29839e6a156c1c412c4b06b17e757f"
-}
